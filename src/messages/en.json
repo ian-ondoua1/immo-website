@@ -1,0 +1,441 @@
+{
+  "Metadata": {
+    "siteName": "Complexe Immofitness Club",
+    "defaultTitle": "Complexe Immofitness Club — Gym and wellness centre in Ngousso, Yaoundé",
+    "defaultDescription": "Weight training, cardio, group classes, hammam, sauna, massage and hair salon in one complex in Ngousso, Yaoundé. Open Monday to Saturday 6am–8pm, Sunday 6am–1pm.",
+    "ogTagline": "Gym and wellness · Ngousso, Yaoundé",
+    "pages": {
+      "forfaits": {
+        "title": "Plans and prices",
+        "description": "Complexe Immofitness Club's Essential, Complete and Premium Wellness plans. Pay cash or by Mobile Money (MTN, Orange)."
+      },
+      "bienEtre": {
+        "title": "Wellness: hammam, sauna, massage, hair salon",
+        "description": "Hammam, sauna, massage, unisex hair salon and lifting at Complexe Immofitness Club in Ngousso. Book on WhatsApp."
+      },
+      "planning": {
+        "title": "Class schedule",
+        "description": "This week's group classes at Complexe Immofitness Club: cardio, strength, dance fitness, circuit training."
+      },
+      "salles": {
+        "title": "Our gyms",
+        "description": "Addresses, opening hours and directions for Complexe Immofitness Club gyms in Yaoundé."
+      },
+      "salle": {
+        "title": "{nom} gym",
+        "description": "Complexe Immofitness Club {nom}: address, opening hours, phone, services and class schedule."
+      },
+      "essai": {
+        "title": "Book my trial session",
+        "description": "Book your trial session at Complexe Immofitness Club in one minute. We'll call you back to confirm."
+      },
+      "appartements": {
+        "title": "immo-fit apartments",
+        "description": "immo-fit furnished apartments: short-term rentals offered by Complexe Immofitness Club."
+      },
+      "contact": {
+        "title": "Contact",
+        "description": "Call, message us on WhatsApp or send a message to Complexe Immofitness Club, Ngousso, Yaoundé."
+      },
+      "mentionsLegales": {
+        "title": "Legal notice",
+        "description": "Legal notice for the Complexe Immofitness Club website."
+      },
+      "notFound": {
+        "title": "Page not found",
+        "description": "This page does not exist."
+      }
+    }
+  },
+  "Common": {
+    "skipToContent": "Skip to content",
+    "country": "Cameroon",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "hours": "Opening hours",
+    "directions": "Directions",
+    "call": "Call",
+    "callNumber": "Call {phone}",
+    "writeWhatsapp": "Message us on WhatsApp",
+    "newTab": "(opens in a new tab)",
+    "price": "{price} FCFA",
+    "perMonth": "FCFA / month",
+    "currency": "FCFA",
+    "duration": "{min} min",
+    "soon": "Coming soon",
+    "photoPending": "Photo [À COMPLÉTER]",
+    "backHome": "Back to home"
+  },
+  "Services": {
+    "musculation": "Weight training",
+    "cardio": "Cardio",
+    "cours": "Group classes",
+    "hammam": "Hammam",
+    "sauna": "Sauna",
+    "massage": "Massage",
+    "coiffure": "Unisex hair salon",
+    "lifting": "Lifting"
+  },
+  "Days": {
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday",
+    "7": "Sunday"
+  },
+  "Nav": {
+    "home": "Complexe Immofitness Club, home",
+    "mainNav": "Main navigation",
+    "complexe": "The complex",
+    "forfaits": "Plans",
+    "planning": "Schedule",
+    "salles": "Our gyms",
+    "application": "App",
+    "bienEtre": "Wellness",
+    "contact": "Contact",
+    "trial": "Trial session",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "localeFr": "Français",
+    "localeEn": "English",
+    "toggleTheme": "Switch between dark and light mode"
+  },
+  "Footer": {
+    "tagline": "Sport is a way of life. We help you go beyond your limits.",
+    "contactTitle": "Contact",
+    "linksTitle": "The complex",
+    "followTitle": "Follow us",
+    "apartments": "immo-fit apartments",
+    "legal": "Legal notice",
+    "socialPending": "{network}: link [À COMPLÉTER]",
+    "rights": "© {year} Complexe Immofitness Club. All rights reserved.",
+    "emailPending": "[À COMPLÉTER]"
+  },
+  "WhatsApp": {
+    "label": "Message us on WhatsApp",
+    "defaultMessage": "Hello Complexe Immofitness Club, I would like some information.",
+    "planMessage": "Hello Complexe Immofitness Club, I'm interested in the {plan} plan. Could you tell me more?",
+    "classMessage": "Hello Complexe Immofitness Club, I would like to book the \"{course}\" class at {time} today in {salle}.",
+    "weekClassMessage": "Hello Complexe Immofitness Club, I would like to book the \"{course}\" class on {day} at {time} ({salle}).",
+    "serviceMessage": "Hello Complexe Immofitness Club, I would like to book: {service}.",
+    "apartmentMessage": "Hello Complexe Immofitness Club, I would like some information about the immo-fit apartments.",
+    "trialMessage": "Hello Complexe Immofitness Club, I just booked a trial session on your website. Name: {nom}. Gym: {salle}. Day: {jour}. Time: {creneau}."
+  },
+  "Hero": {
+    "eyebrow": "NGOUSSO · YAOUNDÉ · SINCE 2021",
+    "title": "Your day starts <red>at 6am.</red>",
+    "text": "Weight training, cardio, group classes, hammam, sauna, massage and hair salon. All in one place, in a single complex.",
+    "ctaTrial": "Book my trial session",
+    "ctaPlans": "See the plans",
+    "speed": "12 KM/H",
+    "zone": "CARDIO ZONE",
+    "treadmillLabel": "3D treadmill"
+  },
+  "LiveCrowd": {
+    "live": "LIVE · {salle}",
+    "people": "people",
+    "capacity": "out of {capacite}",
+    "fillLabel": "Gym occupancy",
+    "calme": "Quiet gym: a great time to come.",
+    "moyen": "Moderately busy.",
+    "plein": "Peak hour.",
+    "closed": "The gym is closed right now.",
+    "updated": "Updated at {time}"
+  },
+  "Marquee": {
+    "label": "Our activities"
+  },
+  "Day": {
+    "eyebrow": "THE COMPLEX",
+    "title": "A day <red>at the complex</red>",
+    "text": "Elsewhere, you come to train. Here, you come for the whole day: the workout, the recovery, then the care.",
+    "listLabel": "The steps of a day at the complex",
+    "carousel": {
+      "pause": "Pause the slideshow",
+      "play": "Resume the slideshow",
+      "prev": "Previous step",
+      "next": "Next step"
+    },
+    "steps": {
+      "musculation": {
+        "time": "06:00",
+        "title": "Weight training",
+        "text": "Machines and free weights, before the city wakes up."
+      },
+      "cours": {
+        "time": "07:30",
+        "title": "Group class",
+        "text": "Cardio, strength or dance, with a coach."
+      },
+      "hammam": {
+        "time": "09:00",
+        "title": "Hammam & sauna",
+        "text": "Recovery after the effort."
+      },
+      "massage": {
+        "time": "10:00",
+        "title": "Massage",
+        "text": "Loosen your muscles, release the pressure."
+      },
+      "coiffure": {
+        "time": "11:00",
+        "title": "Hair salon",
+        "text": "Unisex salon: leave ready for the day."
+      }
+    }
+  },
+  "Quiz": {
+    "eyebrow": "QUIZ",
+    "title": "Which plan is <red>right for you?</red>",
+    "q1": "Your goal?",
+    "q1Options": {
+      "poids": "Lose weight",
+      "muscle": "Build muscle",
+      "detente": "Relax and take care of myself"
+    },
+    "q2": "How many times a week?",
+    "q2Options": {
+      "low": "1 to 2 times",
+      "mid": "3 to 4 times",
+      "daily": "Every day"
+    },
+    "resultLabel": "OUR ADVICE",
+    "reasons": {
+      "detente": "Unlimited hammam and sauna, plus a massage every month.",
+      "low": "Weight training and cardio, at your own pace.",
+      "daily": "You come often: enjoy the recovery too.",
+      "default": "Weight training, group classes and one hammam a week."
+    },
+    "choose": "I'll take this plan"
+  },
+  "Plans": {
+    "eyebrow": "PRICES",
+    "title": "Our <red>plans</red>",
+    "text": "Pay cash or by Mobile Money (MTN, Orange).",
+    "popular": "MOST POPULAR",
+    "choose": "I'll take this plan",
+    "seeAll": "See plan details",
+    "includes": "What's included"
+  },
+  "Today": {
+    "eyebrow": "SCHEDULE",
+    "title": "Today <red>in {salle}</red>",
+    "coach": "Coach: {coach}",
+    "spots": "{count, plural, =0 {Full} one {# spot left} other {# spots left}}",
+    "book": "Book",
+    "full": "Full",
+    "empty": "No group classes today. The weights room and cardio area are open.",
+    "seeWeek": "See this week's schedule"
+  },
+  "Gyms": {
+    "eyebrow": "OUR GYMS",
+    "title": "Our <red>gyms</red>",
+    "text": "All our gyms, with their opening hours and directions.",
+    "details": "See the gym",
+    "photoPrev": "Previous photo",
+    "photoNext": "Next photo",
+    "photoGoTo": "View photo {num}",
+    "photoOpen": "Enlarge photo {num}",
+    "photoClose": "Close photo"
+  },
+  "App": {
+    "eyebrow": "APP",
+    "title": "Your gym in your pocket",
+    "text": "The Complexe Immofitness Club app is coming soon.",
+    "features": {
+      "card": "Your access card to scan at the entrance",
+      "subscription": "Your plan and days remaining",
+      "booking": "Book classes, hammam and massages",
+      "payment": "Pay by Mobile Money"
+    },
+    "googlePlay": "Google Play",
+    "appStore": "App Store",
+    "availableOn": "Get it on",
+    "storeSoon": "Soon on",
+    "mockupLabel": "App preview: access card, active Complete plan, 18 days left",
+    "mockup": {
+      "hello": "Hello",
+      "accessCard": "ACCESS CARD",
+      "scan": "Show this code at reception",
+      "plan": "Complete plan",
+      "active": "Active",
+      "daysLeft": "18 days left",
+      "renew": "Renew"
+    }
+  },
+  "PageForfaits": {
+    "eyebrow": "PRICES",
+    "title": "Our <red>plans</red>",
+    "intro": "Three monthly plans, from weight training only to full wellness. Pay cash or by Mobile Money (MTN, Orange).",
+    "otherTitle": "Other prices",
+    "singleSession": "Single session",
+    "wellness": "Hammam, sauna, massage, hair salon, lifting",
+    "seeWellness": "See wellness prices",
+    "faqEyebrow": "QUESTIONS",
+    "faqTitle": "Payment: <red>your questions</red>",
+    "faq": {
+      "moyens": {
+        "q": "Which payment methods do you accept?",
+        "a": "Cash at reception, and Mobile Money: MTN Mobile Money and Orange Money."
+      },
+      "momo": {
+        "q": "How do I pay by Mobile Money?",
+        "a": "Merchant number and steps: [À COMPLÉTER]. In the meantime, message us on WhatsApp and we'll explain."
+      },
+      "mensuel": {
+        "q": "Are the plans monthly?",
+        "a": "Yes. The three plans shown here are monthly memberships."
+      },
+      "essai": {
+        "q": "Can I try before signing up?",
+        "a": "Yes. Book your trial session online: we'll call you back to set the day and time."
+      }
+    },
+    "ctaTitle": "Not sure yet?",
+    "ctaText": "Come and try the gym before choosing your plan.",
+    "ctaButton": "Book my trial session"
+  },
+  "PageBienEtre": {
+    "eyebrow": "WELLNESS",
+    "title": "Recover, <red>take care</red>",
+    "intro": "After the workout, the recovery, then the care. Hammam, sauna, massage, unisex hair salon and lifting, in the same complex as your gym.",
+    "book": "Book an appointment",
+    "premiumTitle": "All the wellness, every month",
+    "premiumText": "The Premium Wellness plan includes unlimited hammam and sauna, plus one massage a month.",
+    "premiumButton": "See the Premium plan"
+  },
+  "PagePlanning": {
+    "eyebrow": "SCHEDULE",
+    "title": "This week's <red>schedule</red>",
+    "intro": "This week's group classes. Book your spot on WhatsApp.",
+    "filterSalle": "Gym",
+    "filterType": "Class type",
+    "all": "All",
+    "allSalles": "All",
+    "today": "Today",
+    "noClass": "No classes",
+    "empty": "No class matches this filter.",
+    "mockNotice": "Indicative schedule: times and coaches [À COMPLÉTER]."
+  },
+  "PageSalles": {
+    "eyebrow": "OUR GYMS",
+    "title": "Our <red>gyms</red>",
+    "intro": "Find the nearest Complexe Immofitness Club gym, its opening hours and directions."
+  },
+  "PageSalle": {
+    "eyebrow": "GYM · {ville}",
+    "infoTitle": "Practical info",
+    "servicesTitle": "At this gym",
+    "mapTitle": "Map",
+    "mapFrameTitle": "Google Maps map of the {nom} gym",
+    "coachsTitle": "Coaches",
+    "coachsPending": "Coach names and photos: [À COMPLÉTER].",
+    "planningTitle": "Gym schedule",
+    "galleryLabel": "Gym photos"
+  },
+  "PageEssai": {
+    "eyebrow": "TRIAL SESSION",
+    "title": "Book my <red>trial session</red>",
+    "intro": "Fill in this form in one minute. We'll call you back to confirm the day and time.",
+    "asideTitle": "Prefer to write?",
+    "asideText": "Send us a message on WhatsApp, we reply during opening hours."
+  },
+  "PageAppartements": {
+    "eyebrow": "IMMO-FIT APARTMENTS",
+    "title": "Stay <red>close</red> to the complex",
+    "intro": "immo-fit apartments are furnished apartments for short-term rental, offered by Complexe Immofitness Club.",
+    "featuresTitle": "The apartments",
+    "features": {
+      "meuble": "Furnished apartments, ready to live in",
+      "courte": "Short-term rental",
+      "complexe": "Offered by Complexe Immofitness Club"
+    },
+    "detailsPending": "Photos, address, amenities and prices: [À COMPLÉTER].",
+    "book": "Book an apartment",
+    "bookPending": "Booking link [À COMPLÉTER]",
+    "contact": "Ask on WhatsApp"
+  },
+  "PageContact": {
+    "eyebrow": "CONTACT",
+    "title": "Let's <red>talk</red>",
+    "intro": "A question about plans, wellness or the apartments? Call us, message us on WhatsApp or leave a message.",
+    "formTitle": "Send a message",
+    "whatsappTitle": "WhatsApp",
+    "whatsappText": "The fastest way to get an answer."
+  },
+  "PageLegal": {
+    "eyebrow": "INFORMATION",
+    "title": "Legal <red>notice</red>",
+    "editorTitle": "Website publisher",
+    "editorName": "Company name",
+    "editorRegistration": "RCCM / NIU",
+    "director": "Publication director",
+    "hostingTitle": "Hosting",
+    "hostingText": "Host: [À COMPLÉTER].",
+    "dataTitle": "Personal data",
+    "dataText": "Information sent through the forms (name, phone, message) is only used to answer your request. It is never sold or shared. To access or delete it, contact us. Full text: [À COMPLÉTER].",
+    "ipTitle": "Intellectual property",
+    "ipText": "The texts, logos and photos on this website belong to Complexe Immofitness Club. Any reproduction without permission is prohibited.",
+    "pending": "[À COMPLÉTER]"
+  },
+  "Forms": {
+    "name": "Full name",
+    "phone": "Phone",
+    "phoneHint": "Cameroonian number, e.g. 6 98 76 40 72",
+    "salle": "Gym",
+    "salleChoose": "Choose a gym",
+    "day": "Preferred day",
+    "slot": "Time of day",
+    "slots": {
+      "matin": "Morning",
+      "midi": "Midday",
+      "soir": "Evening"
+    },
+    "goal": "Your goal",
+    "goalChoose": "Choose a goal",
+    "goals": {
+      "poids": "Lose weight",
+      "muscle": "Build muscle",
+      "detente": "Relax and take care of myself",
+      "autre": "Other"
+    },
+    "message": "Your message",
+    "consent": "I agree to be contacted by Complexe Immofitness Club about my request.",
+    "honeypot": "Leave this field empty",
+    "required": "required",
+    "submitTrial": "Book my trial session",
+    "submitContact": "Send message",
+    "sending": "Sending…",
+    "errorSummary": "Please fix the highlighted fields.",
+    "rateLimited": "Too many requests in a short time. Try again in a few minutes or message us on WhatsApp.",
+    "sendFailed": "Sending failed. Try again or message us directly on WhatsApp.",
+    "trialSuccessTitle": "Got it, {nom}!",
+    "trialSuccessText": "Your trial session request has been sent. We'll call you back to confirm. You can also confirm right away on WhatsApp.",
+    "confirmWhatsapp": "Confirm on WhatsApp",
+    "contactSuccessTitle": "Message sent",
+    "contactSuccessText": "Thank you! We'll get back to you soon.",
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "nameTooLong": "This name is too long.",
+      "phoneRequired": "Please enter your phone number.",
+      "phoneInvalid": "Invalid number: 9 digits starting with 6 or 2, with or without +237.",
+      "salleRequired": "Please choose a gym.",
+      "dateInvalid": "Please choose a day.",
+      "datePast": "Please choose today or a later day.",
+      "slotRequired": "Please choose a time of day.",
+      "goalRequired": "Please choose a goal.",
+      "consentRequired": "We need your consent to contact you.",
+      "messageRequired": "Please write your message (at least 10 characters).",
+      "messageTooLong": "Your message is too long (1,000 characters max)."
+    }
+  },
+  "NotFound": {
+    "eyebrow": "ERROR 404",
+    "title": "Page <red>not found</red>",
+    "text": "This page doesn't exist or has been moved."
+  }
+}

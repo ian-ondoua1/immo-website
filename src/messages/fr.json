@@ -1,0 +1,441 @@
+{
+  "Metadata": {
+    "siteName": "Complexe Immofitness Club",
+    "defaultTitle": "Complexe Immofitness Club — Salle de sport et bien-être à Ngousso, Yaoundé",
+    "defaultDescription": "Musculation, cardio, cours collectifs, hammam, sauna, massage et coiffure dans un seul complexe à Ngousso, Yaoundé. Ouvert du lundi au samedi de 6h à 20h, le dimanche de 6h à 13h.",
+    "ogTagline": "Salle de sport et bien-être · Ngousso, Yaoundé",
+    "pages": {
+      "forfaits": {
+        "title": "Forfaits et tarifs",
+        "description": "Les forfaits Essentiel, Complet et Premium Bien-être du Complexe Immofitness Club. Paiement en espèces ou par Mobile Money (MTN, Orange)."
+      },
+      "bienEtre": {
+        "title": "Bien-être : hammam, sauna, massage, coiffure",
+        "description": "Hammam, sauna, massage, coiffure mixte et lifting au Complexe Immofitness Club de Ngousso. Prends rendez-vous sur WhatsApp."
+      },
+      "planning": {
+        "title": "Planning des cours",
+        "description": "Le planning de la semaine des cours collectifs du Complexe Immofitness Club : cardio, renforcement, danse fitness, circuit training."
+      },
+      "salles": {
+        "title": "Nos salles",
+        "description": "Adresses, horaires et itinéraires des salles du Complexe Immofitness Club à Yaoundé."
+      },
+      "salle": {
+        "title": "Salle {nom}",
+        "description": "Complexe Immofitness Club {nom} : adresse, horaires, téléphone, services et planning des cours."
+      },
+      "essai": {
+        "title": "Réserver ma séance d'essai",
+        "description": "Réserve ta séance d'essai au Complexe Immofitness Club en une minute. Nous te rappelons pour confirmer."
+      },
+      "appartements": {
+        "title": "Appartements immo-fit",
+        "description": "Les appartements meublés immo-fit : location courte durée proposée par le Complexe Immofitness Club."
+      },
+      "contact": {
+        "title": "Contact",
+        "description": "Appelle, écris sur WhatsApp ou envoie un message au Complexe Immofitness Club, Ngousso, Yaoundé."
+      },
+      "mentionsLegales": {
+        "title": "Mentions légales",
+        "description": "Mentions légales du site du Complexe Immofitness Club."
+      },
+      "notFound": {
+        "title": "Page introuvable",
+        "description": "Cette page n'existe pas."
+      }
+    }
+  },
+  "Common": {
+    "skipToContent": "Aller au contenu",
+    "country": "Cameroun",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "address": "Adresse",
+    "hours": "Horaires",
+    "directions": "Itinéraire",
+    "call": "Appeler",
+    "callNumber": "Appeler le {phone}",
+    "writeWhatsapp": "Écrire sur WhatsApp",
+    "newTab": "(s'ouvre dans un nouvel onglet)",
+    "price": "{price} FCFA",
+    "perMonth": "FCFA / mois",
+    "currency": "FCFA",
+    "duration": "{min} min",
+    "soon": "Bientôt disponible",
+    "photoPending": "Photo [À COMPLÉTER]",
+    "backHome": "Retour à l'accueil"
+  },
+  "Services": {
+    "musculation": "Musculation",
+    "cardio": "Cardio",
+    "cours": "Cours collectifs",
+    "hammam": "Hammam",
+    "sauna": "Sauna",
+    "massage": "Massage",
+    "coiffure": "Coiffure mixte",
+    "lifting": "Lifting"
+  },
+  "Days": {
+    "1": "Lundi",
+    "2": "Mardi",
+    "3": "Mercredi",
+    "4": "Jeudi",
+    "5": "Vendredi",
+    "6": "Samedi",
+    "7": "Dimanche"
+  },
+  "Nav": {
+    "home": "Complexe Immofitness Club, accueil",
+    "mainNav": "Navigation principale",
+    "complexe": "Le complexe",
+    "forfaits": "Forfaits",
+    "planning": "Planning",
+    "salles": "Nos salles",
+    "application": "Application",
+    "bienEtre": "Bien-être",
+    "contact": "Contact",
+    "trial": "Séance d'essai",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "language": "Langue",
+    "localeFr": "Français",
+    "localeEn": "English",
+    "toggleTheme": "Basculer entre mode sombre et mode clair"
+  },
+  "Footer": {
+    "tagline": "Le sport est un mode de vie. Nous t'accompagnons pour aller au-delà de tes limites.",
+    "contactTitle": "Contact",
+    "linksTitle": "Le complexe",
+    "followTitle": "Suis-nous",
+    "apartments": "Appartements immo-fit",
+    "legal": "Mentions légales",
+    "socialPending": "{network} : lien [À COMPLÉTER]",
+    "rights": "© {year} Complexe Immofitness Club. Tous droits réservés.",
+    "emailPending": "[À COMPLÉTER]"
+  },
+  "WhatsApp": {
+    "label": "Nous écrire sur WhatsApp",
+    "defaultMessage": "Bonjour Complexe Immofitness Club, je voudrais des informations.",
+    "planMessage": "Bonjour Complexe Immofitness Club, je suis intéressé(e) par le forfait {plan}. Pouvez-vous me donner plus d'informations ?",
+    "classMessage": "Bonjour Complexe Immofitness Club, je voudrais réserver le cours « {course} » de {time} aujourd'hui à {salle}.",
+    "weekClassMessage": "Bonjour Complexe Immofitness Club, je voudrais réserver le cours « {course} » du {day} à {time} ({salle}).",
+    "serviceMessage": "Bonjour Complexe Immofitness Club, je voudrais prendre rendez-vous pour : {service}.",
+    "apartmentMessage": "Bonjour Complexe Immofitness Club, je voudrais des informations sur les appartements immo-fit.",
+    "trialMessage": "Bonjour Complexe Immofitness Club, je viens de réserver une séance d'essai sur votre site. Nom : {nom}. Salle : {salle}. Jour : {jour}. Créneau : {creneau}."
+  },
+  "Hero": {
+    "eyebrow": "NGOUSSO · YAOUNDÉ · DEPUIS 2021",
+    "title": "Ta journée commence <red>à 6h.</red>",
+    "text": "Musculation, cardio, cours collectifs, hammam, sauna, massage et coiffure. Tout au même endroit, dans un seul complexe.",
+    "ctaTrial": "Réserver ma séance d'essai",
+    "ctaPlans": "Voir les forfaits",
+    "speed": "12 KM/H",
+    "zone": "ZONE CARDIO",
+    "treadmillLabel": "Tapis de course en 3D"
+  },
+  "LiveCrowd": {
+    "live": "EN DIRECT · {salle}",
+    "people": "personnes",
+    "capacity": "sur {capacite} places",
+    "fillLabel": "Taux de remplissage de la salle",
+    "calme": "Salle calme : c'est le bon moment pour venir.",
+    "moyen": "Affluence moyenne.",
+    "plein": "Heure de pointe.",
+    "closed": "Salle fermée pour le moment.",
+    "updated": "Mis à jour à {time}"
+  },
+  "Marquee": {
+    "label": "Nos activités"
+  },
+  "Day": {
+    "eyebrow": "LE COMPLEXE",
+    "title": "Une journée <red>au complexe</red>",
+    "text": "Ailleurs, on vient pour s'entraîner. Ici, on vient pour toute la journée : l'effort, la récupération, puis le soin.",
+    "listLabel": "Les étapes d'une journée au complexe",
+    "carousel": {
+      "pause": "Mettre en pause le défilement",
+      "play": "Reprendre le défilement",
+      "prev": "Étape précédente",
+      "next": "Étape suivante"
+    },
+    "steps": {
+      "musculation": {
+        "time": "06:00",
+        "title": "Musculation",
+        "text": "Machines et poids libres, avant que la ville se réveille."
+      },
+      "cours": {
+        "time": "07:30",
+        "title": "Cours collectif",
+        "text": "Cardio, renforcement ou danse, avec un coach."
+      },
+      "hammam": {
+        "time": "09:00",
+        "title": "Hammam & sauna",
+        "text": "La récupération après l'effort."
+      },
+      "massage": {
+        "time": "10:00",
+        "title": "Massage",
+        "text": "Détendre les muscles, relâcher la pression."
+      },
+      "coiffure": {
+        "time": "11:00",
+        "title": "Coiffure",
+        "text": "Salon mixte : repartir prêt pour la journée."
+      }
+    }
+  },
+  "Quiz": {
+    "eyebrow": "QUIZ",
+    "title": "Quel forfait est fait <red>pour toi ?</red>",
+    "q1": "Ton objectif ?",
+    "q1Options": {
+      "poids": "Perdre du poids",
+      "muscle": "Prendre du muscle",
+      "detente": "Me détendre et prendre soin de moi"
+    },
+    "q2": "Combien de fois par semaine ?",
+    "q2Options": {
+      "low": "1 à 2 fois",
+      "mid": "3 à 4 fois",
+      "daily": "Tous les jours"
+    },
+    "resultLabel": "NOTRE CONSEIL",
+    "reasons": {
+      "detente": "Hammam et sauna illimités, plus un massage chaque mois.",
+      "low": "Musculation et cardio, à ton rythme.",
+      "daily": "Tu viens souvent : profite aussi de la récupération.",
+      "default": "Musculation, cours collectifs et un hammam par semaine."
+    },
+    "choose": "Je choisis cette formule"
+  },
+  "Plans": {
+    "eyebrow": "TARIFS",
+    "title": "Nos <red>forfaits</red>",
+    "text": "Paiement en espèces ou par Mobile Money (MTN, Orange).",
+    "popular": "LE PLUS CHOISI",
+    "choose": "Je choisis cette formule",
+    "seeAll": "Voir le détail des forfaits",
+    "includes": "Ce qui est inclus"
+  },
+  "Today": {
+    "eyebrow": "PLANNING",
+    "title": "Aujourd'hui <red>à {salle}</red>",
+    "coach": "Coach : {coach}",
+    "spots": "{count, plural, =0 {Complet} one {# place restante} other {# places restantes}}",
+    "book": "Réserver",
+    "full": "Complet",
+    "empty": "Pas de cours collectif aujourd'hui. La salle de musculation et le cardio restent ouverts.",
+    "seeWeek": "Voir le planning de la semaine"
+  },
+  "Gyms": {
+    "eyebrow": "NOS SALLES",
+    "title": "Nos <red>salles</red>",
+    "text": "Toutes nos salles, avec leurs horaires et l'itinéraire pour venir.",
+    "details": "Voir la salle",
+    "photoPrev": "Photo précédente",
+    "photoNext": "Photo suivante",
+    "photoGoTo": "Voir la photo {num}",
+    "photoOpen": "Agrandir la photo {num}",
+    "photoClose": "Fermer la photo"
+  },
+  "App": {
+    "eyebrow": "APPLICATION",
+    "title": "Ta salle dans ta poche",
+    "text": "L'application du Complexe Immofitness Club arrive bientôt.",
+    "features": {
+      "card": "Ta carte d'accès à scanner à l'entrée",
+      "subscription": "Ton abonnement et tes jours restants",
+      "booking": "Réservation des cours, du hammam et des massages",
+      "payment": "Paiement par Mobile Money"
+    },
+    "googlePlay": "Google Play",
+    "appStore": "App Store",
+    "availableOn": "Disponible sur",
+    "storeSoon": "Bientôt sur",
+    "mockupLabel": "Aperçu de l'application : carte d'accès, abonnement Complet actif, 18 jours restants",
+    "mockup": {
+      "hello": "Bonjour",
+      "accessCard": "CARTE D'ACCÈS",
+      "scan": "Présente ce code à l'accueil",
+      "plan": "Abonnement Complet",
+      "active": "Actif",
+      "daysLeft": "18 jours restants",
+      "renew": "Renouveler"
+    }
+  },
+  "PageForfaits": {
+    "eyebrow": "TARIFS",
+    "title": "Nos <red>forfaits</red>",
+    "intro": "Trois formules au mois, de la musculation seule jusqu'au bien-être complet. Paiement en espèces ou par Mobile Money (MTN, Orange).",
+    "otherTitle": "Autres tarifs",
+    "singleSession": "Séance à l'unité",
+    "wellness": "Hammam, sauna, massage, coiffure, lifting",
+    "seeWellness": "Voir les tarifs bien-être",
+    "faqEyebrow": "QUESTIONS",
+    "faqTitle": "Paiement : <red>vos questions</red>",
+    "faq": {
+      "moyens": {
+        "q": "Quels moyens de paiement acceptez-vous ?",
+        "a": "Les espèces à l'accueil, et le Mobile Money : MTN Mobile Money et Orange Money."
+      },
+      "momo": {
+        "q": "Comment payer par Mobile Money ?",
+        "a": "Numéro marchand et procédure : [À COMPLÉTER]. En attendant, écris-nous sur WhatsApp et nous t'expliquons."
+      },
+      "mensuel": {
+        "q": "Les forfaits sont-ils au mois ?",
+        "a": "Oui. Les trois forfaits présentés ici sont des abonnements mensuels."
+      },
+      "essai": {
+        "q": "Puis-je essayer avant de m'abonner ?",
+        "a": "Oui. Réserve ta séance d'essai en ligne : nous te rappelons pour fixer le jour et l'heure."
+      }
+    },
+    "ctaTitle": "Pas encore sûr(e) ?",
+    "ctaText": "Viens essayer la salle avant de choisir ton forfait.",
+    "ctaButton": "Réserver ma séance d'essai"
+  },
+  "PageBienEtre": {
+    "eyebrow": "BIEN-ÊTRE",
+    "title": "Récupérer, <red>prendre soin</red>",
+    "intro": "Après l'effort, la récupération, puis le soin. Hammam, sauna, massage, coiffure mixte et lifting, dans le même complexe que ta salle.",
+    "book": "Prendre rendez-vous",
+    "premiumTitle": "Tout le bien-être, chaque mois",
+    "premiumText": "Le forfait Premium Bien-être comprend le hammam et le sauna illimités, plus un massage par mois.",
+    "premiumButton": "Voir le forfait Premium"
+  },
+  "PagePlanning": {
+    "eyebrow": "PLANNING",
+    "title": "Planning <red>de la semaine</red>",
+    "intro": "Les cours collectifs de la semaine. Réserve ta place sur WhatsApp.",
+    "filterSalle": "Salle",
+    "filterType": "Type de cours",
+    "all": "Tous",
+    "allSalles": "Toutes",
+    "today": "Aujourd'hui",
+    "noClass": "Pas de cours",
+    "empty": "Aucun cours ne correspond à ce filtre.",
+    "mockNotice": "Planning indicatif : horaires et coachs [À COMPLÉTER]."
+  },
+  "PageSalles": {
+    "eyebrow": "NOS SALLES",
+    "title": "Nos <red>salles</red>",
+    "intro": "Trouve la salle du Complexe Immofitness Club la plus proche, ses horaires et l'itinéraire pour venir."
+  },
+  "PageSalle": {
+    "eyebrow": "SALLE · {ville}",
+    "infoTitle": "Infos pratiques",
+    "servicesTitle": "Dans cette salle",
+    "mapTitle": "Plan d'accès",
+    "mapFrameTitle": "Carte Google Maps de la salle {nom}",
+    "coachsTitle": "Les coachs",
+    "coachsPending": "Noms et photos des coachs : [À COMPLÉTER].",
+    "planningTitle": "Planning de la salle",
+    "galleryLabel": "Photos de la salle"
+  },
+  "PageEssai": {
+    "eyebrow": "SÉANCE D'ESSAI",
+    "title": "Réserver ma <red>séance d'essai</red>",
+    "intro": "Remplis ce formulaire en une minute. Nous te rappelons pour confirmer le jour et l'heure.",
+    "asideTitle": "Tu préfères écrire ?",
+    "asideText": "Envoie-nous un message sur WhatsApp, nous répondons pendant les heures d'ouverture."
+  },
+  "PageAppartements": {
+    "eyebrow": "APPARTEMENTS IMMO-FIT",
+    "title": "Séjourner <red>à côté</red> du complexe",
+    "intro": "Les appartements immo-fit sont des appartements meublés en location courte durée, proposés par le Complexe Immofitness Club.",
+    "featuresTitle": "Les appartements",
+    "features": {
+      "meuble": "Appartements meublés, prêts à vivre",
+      "courte": "Location courte durée",
+      "complexe": "Proposés par le Complexe Immofitness Club"
+    },
+    "detailsPending": "Photos, adresse, équipements et tarifs : [À COMPLÉTER].",
+    "book": "Réserver un appartement",
+    "bookPending": "Lien de réservation [À COMPLÉTER]",
+    "contact": "Se renseigner sur WhatsApp"
+  },
+  "PageContact": {
+    "eyebrow": "CONTACT",
+    "title": "Parlons <red>de toi</red>",
+    "intro": "Une question sur les forfaits, le bien-être ou les appartements ? Appelle-nous, écris-nous sur WhatsApp ou laisse un message.",
+    "formTitle": "Envoyer un message",
+    "whatsappTitle": "WhatsApp",
+    "whatsappText": "Le plus rapide pour une réponse."
+  },
+  "PageLegal": {
+    "eyebrow": "INFORMATIONS",
+    "title": "Mentions <red>légales</red>",
+    "editorTitle": "Éditeur du site",
+    "editorName": "Raison sociale",
+    "editorRegistration": "RCCM / NIU",
+    "director": "Directeur de la publication",
+    "hostingTitle": "Hébergement",
+    "hostingText": "Hébergeur : [À COMPLÉTER].",
+    "dataTitle": "Données personnelles",
+    "dataText": "Les informations envoyées par les formulaires (nom, téléphone, message) servent uniquement à répondre à ta demande. Elles ne sont ni vendues ni cédées. Pour les consulter ou les supprimer, contacte-nous. Texte complet : [À COMPLÉTER].",
+    "ipTitle": "Propriété intellectuelle",
+    "ipText": "Les textes, logos et photos de ce site appartiennent au Complexe Immofitness Club. Toute reproduction sans autorisation est interdite.",
+    "pending": "[À COMPLÉTER]"
+  },
+  "Forms": {
+    "name": "Nom et prénom",
+    "phone": "Téléphone",
+    "phoneHint": "Numéro camerounais, ex. 6 98 76 40 72",
+    "salle": "Salle",
+    "salleChoose": "Choisir une salle",
+    "day": "Jour souhaité",
+    "slot": "Créneau",
+    "slots": {
+      "matin": "Matin",
+      "midi": "Midi",
+      "soir": "Soir"
+    },
+    "goal": "Ton objectif",
+    "goalChoose": "Choisir un objectif",
+    "goals": {
+      "poids": "Perdre du poids",
+      "muscle": "Prendre du muscle",
+      "detente": "Me détendre et prendre soin de moi",
+      "autre": "Autre"
+    },
+    "message": "Ton message",
+    "consent": "J'accepte d'être recontacté(e) par le Complexe Immofitness Club au sujet de ma demande.",
+    "honeypot": "Ne pas remplir ce champ",
+    "required": "obligatoire",
+    "submitTrial": "Réserver ma séance d'essai",
+    "submitContact": "Envoyer le message",
+    "sending": "Envoi en cours…",
+    "errorSummary": "Merci de corriger les champs signalés.",
+    "rateLimited": "Trop de demandes en peu de temps. Réessaie dans quelques minutes ou écris-nous sur WhatsApp.",
+    "sendFailed": "L'envoi a échoué. Réessaie ou écris-nous directement sur WhatsApp.",
+    "trialSuccessTitle": "C'est noté, {nom} !",
+    "trialSuccessText": "Ta demande de séance d'essai est bien envoyée. Nous te rappelons pour confirmer. Tu peux aussi confirmer tout de suite sur WhatsApp.",
+    "confirmWhatsapp": "Confirmer sur WhatsApp",
+    "contactSuccessTitle": "Message envoyé",
+    "contactSuccessText": "Merci ! Nous te répondons au plus vite.",
+    "errors": {
+      "nameRequired": "Indique ton nom.",
+      "nameTooLong": "Ce nom est trop long.",
+      "phoneRequired": "Indique ton numéro de téléphone.",
+      "phoneInvalid": "Numéro invalide : 9 chiffres commençant par 6 ou 2, avec ou sans +237.",
+      "salleRequired": "Choisis une salle.",
+      "dateInvalid": "Choisis un jour.",
+      "datePast": "Choisis un jour à partir d'aujourd'hui.",
+      "slotRequired": "Choisis un créneau.",
+      "goalRequired": "Choisis un objectif.",
+      "consentRequired": "Ton accord est nécessaire pour qu'on te recontacte.",
+      "messageRequired": "Écris ton message (10 caractères minimum).",
+      "messageTooLong": "Ton message est trop long (1 000 caractères maximum)."
+    }
+  },
+  "NotFound": {
+    "eyebrow": "ERREUR 404",
+    "title": "Page <red>introuvable</red>",
+    "text": "Cette page n'existe pas ou a été déplacée."
+  }
+}
